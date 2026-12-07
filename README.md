@@ -22,6 +22,7 @@ Robocopy Scheduler is an intuitive GUI frontend and scheduling management tool d
 - **Sleep Prevention & System Tray Residency**: Blocks system sleep while waiting for schedules and supports background startup on Windows boot.
 - **Log Management & CSV Export**: Displays execution history and error details in real-time with CSV export capability.
 - **Multi-Channel Notifications**: Automatically sends backup results to **Slack Webhooks** or **ntfy.sh**.
+- **Multilingual UI (16 Languages)**: Supports English, Japanese, Chinese (Simplified & Traditional), Korean, Spanish, German, French, Portuguese (Brazil), Italian, Russian, Turkish, Indonesian, Vietnamese, Thai, and Polish with automatic OS language detection and instant switching.
 - **Native AOT Compiled**: Built with .NET 10 (Native AOT) as a standalone portable application with no external runtime requirements.
 
 ### Quick Start
@@ -33,7 +34,7 @@ Robocopy Scheduler is an intuitive GUI frontend and scheduling management tool d
 
 ### Editions & Licensing
 
-- **Free Edition**: Fully free for personal environments and non-managed devices. In corporate environments, all features except scheduled automatic execution are available (manual execution only).
+- **Free Edition**: Fully free for personal environments and non-managed devices. In corporate environments, a 14-day free trial is available upon initial launch to evaluate all Pro features; after the trial, all features except scheduled automatic execution remain available (manual execution only).
 - **Pro Edition**: Unlocks all features, including automated scheduled execution, in corporate environments (e.g., domain-joined PCs or Entra ID environments).
 
 ### Terms & Disclaimer
@@ -65,6 +66,7 @@ Robocopy Scheduler（ロボコピー・スケジューラー）は、Windows標�
 - **スリープ防止＆タスクトレイ常駐**: スケジュール待機中のPC自動スリープをブロックする機能を搭載。Windows起動時のバックグラウンド自動起動にも対応しています。
 - **ログ管理とCSVエクスポート**: 実行履歴やエラー詳細をリアルタイムで一覧表示し、CSV形式でファイル出力が可能です。
 - **多重外部通知機能**: バックアップ実行結果を **Slack Webhook** や **ntfy.sh** へ自動送信できます。
+- **多言語UI対応（16言語）**: 英語、日本語、中国語（簡体字・繁体字）、韓国語、スペイン語、ドイツ語、フランス語、ポルトガル語（ブラジル）、イタリア語、ロシア語、トルコ語、インドネシア語、ベトナム語、タイ語、ポーランド語に対応。初回起動時のOS表示言語自動判別および全体設定からの即時切り替えに対応しています。
 - **Native AOT コンパイル**: .NET 10 (Native AOT) により単体動作し、.NETランタイムなどの追加インストールは不要です（ポータブル対応）。
 
 ### 使い方
@@ -76,7 +78,7 @@ Robocopy Scheduler（ロボコピー・スケジューラー）は、Windows標�
 
 ### エディションとライセンス
 
-- **Free版**: 個人環境や非管理デバイスでは、完全無料で全機能をご利用いただけます。企業環境でもFree版を利用可能ですが、スケジュール自動実行機能は制限されます（手動実行のみ対応）。
+- **Free版**: 個人環境や非管理デバイスでは、完全無料で全機能をご利用いただけます。企業環境でも初回起動から14日間は全機能（スケジュール実行含む）を無料でお試しいただけるトライアル期間が適用され、期間終了後も手動実行機能は引き続きご利用いただけます（スケジュール自動実行のみ制限）。
 - **Pro版**: 企業環境（ドメイン参加PCやEntra ID環境など）において、スケジュール実行機能を含むすべての機能を利用するために必要です。
 
 ### 利用規約・免責事項
