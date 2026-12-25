@@ -17,11 +17,11 @@ Robocopy Scheduler is an intuitive GUI frontend and scheduling management tool d
 
 ### Key Features
 
-- **Intuitive GUI & Advanced Options**: Easily configure backup modes such as **Mirror (/MIR)**, **Safe Add (/E)**, or **Update (/E /XO)**, as well as multi-threading, SMB compression (`/COMPRESS`), and bypassing access denial (`/ZB`).
+- **Intuitive GUI & Advanced Options**: Easily configure backup modes such as **Mirror (/MIR)**, **Safe Add (/E)**, or **Update (/E /XO)**, multi-threading, SMB compression (`/COMPRESS`), bypassing access denial (`/ZB`), one-shot **Dry Run (/L)**, and easy Robocopy detailed log file output (`/UNILOG`, `/UNILOG+`, `/LOG`, `/LOG+`) with an **Open Log** button.
 - **Flexible Automated Scheduling**: Supports Daily, Hourly, Weekly, Monthly, and advanced **Custom (Cron)** schedule expressions.
 - **Sleep Prevention & System Tray Residency**: Blocks system sleep while waiting for schedules and supports background startup on Windows boot.
-- **Log Management & CSV Export**: Displays execution history and error details in real-time with CSV export capability.
-- **Multi-Channel Notifications**: Automatically sends backup results to **Slack Webhooks** or **ntfy.sh**.
+- **Real-Time Progress, Log Management & CSV Export**: Shows live elapsed time, previous run duration, processed count, transferred size, and transfer speed (MB/s) in the status bar without slowing down copies, and displays file/folder summaries and error details in real-time with CSV export capability.
+- **Multi-Channel Notifications**: Automatically sends backup results, file/folder summaries, and duration to **Slack Webhooks** or **ntfy.sh**.
 - **Multilingual UI (16 Languages)**: Supports English, Japanese, Chinese (Simplified & Traditional), Korean, Spanish, German, French, Portuguese (Brazil), Italian, Russian, Turkish, Indonesian, Vietnamese, Thai, and Polish with automatic OS language detection and instant switching.
 - **Native AOT Compiled**: Built with .NET 10 (Native AOT) as a standalone portable application with no external runtime requirements.
 
@@ -30,7 +30,7 @@ Robocopy Scheduler is an intuitive GUI frontend and scheduling management tool d
 1. Extract the downloaded archive and place the entire folder in any directory, then run `RobocopyScheduler.exe` inside it.
 2. Click **Add New** in the "Job Settings" tab to create a backup job, then select your Source and Destination folders.
 3. Configure your desired backup mode, performance options, and schedule settings.
-4. Check **Enable schedule for this job** and click **Save Job** (or click **Run Now** for manual execution).
+4. Check **Enable schedule for this job** and click **Save Job** (you can also test safely with **Dry Run (/L)** or run immediately with **Run Now**).
 
 ### Editions & Licensing
 
@@ -61,11 +61,11 @@ Robocopy Scheduler（ロボコピー・スケジューラー）は、Windows標�
 
 ### 主な機能
 
-- **直感的GUI設定と多機能オプション**: **完全同期 (/MIR)**、**安全追加 (/E)**、**最新化 (/E /XO)** などのバックアップ方式をワンクリックで設定可能。マルチスレッド転送、SMB圧縮 (`/COMPRESS`)、アクセス権エラー回避 (`/ZB`) にも対応しています。
+- **直感的GUI設定と多機能オプション**: **完全同期 (/MIR)**、**安全追加 (/E)**、**最新化 (/E /XO)** などのバックアップ方式をワンクリックで設定可能。マルチスレッド転送、SMB圧縮 (`/COMPRESS`)、アクセス権エラー回避 (`/ZB`)、事前確認用のワンショット **ドライラン (/L)**、「ログを開く」ボタン付きの Robocopy 詳細ログ出力設定（`/UNILOG`, `/UNILOG+`, `/LOG`, `/LOG+`）にも対応しています。
 - **柔軟な自動スケジュール**: 毎日、毎時、毎週、毎月だけでなく、**カスタム (Cron式)** による高度なスケジュール設定が可能です。
 - **スリープ防止＆タスクトレイ常駐**: スケジュール待機中のPC自動スリープをブロックする機能を搭載。Windows起動時のバックグラウンド自動起動にも対応しています。
-- **ログ管理とCSVエクスポート**: 実行履歴やエラー詳細をリアルタイムで一覧表示し、CSV形式でファイル出力が可能です。
-- **多重外部通知機能**: バックアップ実行結果を **Slack Webhook** や **ntfy.sh** へ自動送信できます。
+- **リアルタイム進捗・ログ管理とCSVエクスポート**: コピー速度に影響を与えず経過時間・前回所要時間・処理済み件数・転送量・転送速度（MB/s）をステータスバーにリアルタイム表示。実行結果サマリー（ファイル数・フォルダ数・所要時間）やエラー詳細を一覧表示し、CSV形式で出力可能です。
+- **多重外部通知機能**: バックアップ実行結果・サマリー（ファイル数・フォルダ数）・所要時間を **Slack Webhook** や **ntfy.sh** へ自動送信できます。
 - **多言語UI対応（16言語）**: 英語、日本語、中国語（簡体字・繁体字）、韓国語、スペイン語、ドイツ語、フランス語、ポルトガル語（ブラジル）、イタリア語、ロシア語、トルコ語、インドネシア語、ベトナム語、タイ語、ポーランド語に対応。初回起動時のOS表示言語自動判別および全体設定からの即時切り替えに対応しています。
 - **Native AOT コンパイル**: .NET 10 (Native AOT) により単体動作し、.NETランタイムなどの追加インストールは不要です（ポータブル対応）。
 
@@ -74,7 +74,7 @@ Robocopy Scheduler（ロボコピー・スケジューラー）は、Windows標�
 1. ダウンロードしたアーカイブを展開し、フォルダごと任意の場所に配置して、その中の `RobocopyScheduler.exe` を起動します。
 2. 「ジョブ設定」タブで「新規追加」をクリックし、コピー元フォルダとコピー先フォルダを指定します。
 3. バックアップ方式、転送オプション、実行スケジュールを設定します。
-4. 「このジョブのスケジュールを有効にする」にチェックを入れて「ジョブを保存」します（「今すぐ手動実行」による即時実行も可能です）。
+4. 「このジョブのスケジュールを有効にする」にチェックを入れて「ジョブを保存」します（「ドライラン (/L)」による事前確認や「今すぐ手動実行」による即時実行も可能です）。
 
 ### エディションとライセンス
 
